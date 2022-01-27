@@ -105,7 +105,7 @@ Introdução
         print("lista vazia")
 ```
 
-### Imprimir Listas
+### Carrega Tudo
 ```python
    def le_de_ficheiro(nome_ficheiro):
       try:
@@ -116,7 +116,7 @@ Introdução
          pass
 ```
 
-### Guarda
+### Guarda Tudo
 ```python
    def guarda_em_ficheiro(nome_do_ficheiro, dados):
        with open(nome_do_ficheiro, "wb") as f:
