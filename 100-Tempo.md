@@ -104,3 +104,21 @@ Introdução
     else:
         print("lista vazia")
 ```
+
+### Imprimir Listas
+```python
+   def le_de_ficheiro(nome_ficheiro):
+      try:
+         with open(nome_ficheiro, "rb") as f:
+             return pickle.load(f)
+      except EOFError:
+         print("Ficheiros vazios. Ainda não foram introduzidos todos os dados necessarios")
+         pass
+```
+
+### Guarda
+```python
+   def guarda_em_ficheiro(nome_do_ficheiro, dados):
+       with open(nome_do_ficheiro, "wb") as f:
+           pickle.dump(dados, f)
+```
