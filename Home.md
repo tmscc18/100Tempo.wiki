@@ -178,7 +178,7 @@ Introdução
 &nbsp;&nbsp;&nbsp;:param cabecalho: cabecalho para a listagem  
 &nbsp;&nbsp;&nbsp;:param lista: lista a ser impressa
 
->def imprime_lista_de_dicionarios
+>def imprime_lista_de_dicionarios  
 &nbsp;&nbsp;&nbsp;Obtem a lista guardada no ficheiro e imprime essa lista  
 &nbsp;&nbsp;&nbsp;:param lista: Lista  
 &nbsp;&nbsp;&nbsp;:param Print: Imprime a lista adequadamente indicada anteriormente, por meio do menu
@@ -204,7 +204,7 @@ Introdução
        with open(nome_do_ficheiro, "wb") as f:
            pickle.dump(dados, f)
 ```
->def guarda_em_ficheiro
+>def guarda_em_ficheiro  
 &nbsp;&nbsp;&nbsp;Obtem a lista guardada no ficheiro e imprime essa lista  
 &nbsp;&nbsp;&nbsp;:param nome_do_ficheiro: nome do ficheiro onde vai guardar os dados  
 &nbsp;&nbsp;&nbsp;:param dados: dados a serem guardados
