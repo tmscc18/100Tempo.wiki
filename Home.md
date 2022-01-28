@@ -181,7 +181,7 @@ Introdução
 >def imprime_lista_de_dicionarios  
 &nbsp;&nbsp;&nbsp;Obtem a lista guardada no ficheiro e imprime essa lista  
 &nbsp;&nbsp;&nbsp;:param lista: Lista  
-&nbsp;&nbsp;&nbsp;:param Print: Imprime a lista adequadamente indicada anteriormente, por meio do menu
+&nbsp;&nbsp;&nbsp;:param Print: Imprime a lista adequadamente indicada anteriormente por meio do menu
 
 
 ### Carrega Tudo
