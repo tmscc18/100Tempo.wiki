@@ -1,8 +1,8 @@
 Introdução
 ===
+### Main
 
-### Menu de aluguer de trotinetes
-
+> Main menu da aplicação - Direciona aos locais adequados consuante a escolha
 ```python
    print("""
         *********************************************************************
@@ -22,6 +22,16 @@ Introdução
         *********************************************************************
         """)
 ```
+>def pergunta_id  
+&nbsp;&nbsp;&nbsp;:param questao: "Qual o seu id de cliente?"  
+&nbsp;&nbsp;&nbsp;:param lista: lista_de_utilizadores  
+&nbsp;&nbsp;&nbsp;:return: idx (tabela)  
+&nbsp;&nbsp;&nbsp;:verificação da existencia de valores pre-existentes noutra lista
+
+>def guarda_as_listas_em_ficheiros  
+&nbsp;&nbsp;&nbsp;:param lista_de_utilizadores: lista_de_utilizadores  
+&nbsp;&nbsp;&nbsp;:param lista_de_veiculos: lista_de_veiculos  
+&nbsp;&nbsp;&nbsp;:return: Guarda as listas nos ficheiros apropriados
 
 ### Criar Trotinetes
 ```python
@@ -37,6 +47,16 @@ Introdução
             print("\nValor inserido inálido. Use apenas letras para a Marca\n")
             continue
 ```
+>def cria_trotineta  
+&nbsp;&nbsp;&nbsp;Pede ao utilizador para introduzir uma nova trotineta  
+&nbsp;&nbsp;&nbsp;:return: dicionario com uma trotineta na forma, \  
+&nbsp;&nbsp;&nbsp;{"marca": marca, \  
+&nbsp;&nbsp;&nbsp;"matricula": modelo}
+
+>def imprime_lista_de_trotinetas  
+&nbsp;&nbsp;&nbsp;Obtem a lista guardada no ficheiro e imprime essa lista  
+&nbsp;&nbsp;&nbsp;:return:  
+&nbsp;&nbsp;&nbsp;:param lista_de_veiculos:
 
 ### Criar Utilizadores
 ```python
@@ -52,6 +72,18 @@ Introdução
             print("\nValor inserido inálido. Use apenas digidos para o Telemóvel e letras para os outros campos\n")
             continue
 ```
+>def cria_novo_utilizador  
+&nbsp;&nbsp;&nbsp;Pede os dados de um novo utilizador  
+&nbsp;&nbsp;&nbsp;:return: dicionario com o novo utilizador, \  
+&nbsp;&nbsp;&nbsp;{"nome": nome, \  
+&nbsp;&nbsp;&nbsp;"email": email, \  
+&nbsp;&nbsp;&nbsp;"telemovel": telemovel, \  
+&nbsp;&nbsp;&nbsp;"password": password}
+
+>def imprime_lista_de_utilizadores  
+&nbsp;&nbsp;&nbsp;Obtem a lista guardada no ficheiro e imprime essa lista  
+&nbsp;&nbsp;&nbsp;:return:  
+&nbsp;&nbsp;&nbsp;:param lista_de_utilizadores:
 
 ### Criar Aluguer
 ```python
@@ -78,6 +110,19 @@ Introdução
             print("Valor inserido inálido. Use apenas digidos\n")
             continue
 ```
+>def cria_aluguer  
+&nbsp;&nbsp;&nbsp;Pede ao utilizador para introduzir um novo aluguer mas tem que haver  
+&nbsp;&nbsp;&nbsp;obrigatoriamente uma trotinete e um utilizador antes criado  
+&nbsp;&nbsp;&nbsp;:return: dicionario com uma trotineta na forma, \  
+&nbsp;&nbsp;&nbsp;{"nif": nif_cliente, \  
+&nbsp;&nbsp;&nbsp;"serie_trotinete": num_serie_troti, \  
+&nbsp;&nbsp;&nbsp;"data_hora": hora_data, \  
+&nbsp;&nbsp;&nbsp;"estado": estado_troti}
+
+>def imprime_lista_de_aluguer  
+&nbsp;&nbsp;&nbsp;Obtem a lista guardada no ficheiro e imprime essa lista  
+&nbsp;&nbsp;&nbsp;:return:  
+&nbsp;&nbsp;&nbsp;:param lista_de_utilizadores:
 
 ### Criar Reportes
 ```python
@@ -91,6 +136,17 @@ Introdução
             print("Valor inserido inálido. Use apenas letras\n")
             continue
 ```
+>def cria_report  
+&nbsp;&nbsp;&nbsp;Pede ao utilizador para introduzir um novo reporte mas tem que haver obrigatoriamente um &nbsp;&nbsp;&nbsp;utilizador antes criado  
+&nbsp;&nbsp;&nbsp;:return: dicionario com um reporte na forma, \  
+&nbsp;&nbsp;&nbsp;{"clientid": clientid, \  
+&nbsp;&nbsp;&nbsp;"tipo": tipo, \  
+&nbsp;&nbsp;&nbsp;"story": story}  
+
+>def imprime_lista_de_report  
+&nbsp;&nbsp;&nbsp;Obtem a lista guardada no ficheiro e imprime essa lista  
+&nbsp;&nbsp;&nbsp;:return:  
+&nbsp;&nbsp;&nbsp;:param lista_de_reporte:
 
 ### Imprimir Listas
 ```python
@@ -104,6 +160,29 @@ Introdução
     else:
         print("lista vazia")
 ```
+>def imprime_lista  
+&nbsp;&nbsp;&nbsp;Imprime a :attr:`lista` na forma de uma tabela com um cabeçalho  
+&nbsp;&nbsp;&nbsp;Recebe uma lista na forma  
+&nbsp;&nbsp;&nbsp;[\  
+&nbsp;&nbsp;&nbsp;{"atrib1": valor 1, "atrib2": valor 2, ...}, \  
+&nbsp;&nbsp;&nbsp;{"atrib1": valor 1, "atrib2": valor 2, ...},  
+&nbsp;&nbsp;&nbsp;...  
+&nbsp;&nbsp;&nbsp;]  
+&nbsp;&nbsp;&nbsp;e imprime no terminal uma tabela na forma  
+&nbsp;&nbsp;&nbsp;==  ======  ======  
+&nbsp;&nbsp;&nbsp;id  atrib1  atrib2  
+&nbsp;&nbsp;&nbsp;==  ======  ======  
+&nbsp;&nbsp;&nbsp;0   valor1  valor2  
+&nbsp;&nbsp;&nbsp;1   ...      ...  
+&nbsp;&nbsp;&nbsp;==  ======  ======  
+&nbsp;&nbsp;&nbsp;:param cabecalho: cabecalho para a listagem  
+&nbsp;&nbsp;&nbsp;:param lista: lista a ser impressa
+
+>def imprime_lista_de_dicionarios
+&nbsp;&nbsp;&nbsp;Obtem a lista guardada no ficheiro e imprime essa lista  
+&nbsp;&nbsp;&nbsp;:param lista: Lista  
+&nbsp;&nbsp;&nbsp;:param Print: Imprime a lista adequadamente indicada anteriormente, por meio do menu
+
 
 ### Carrega Tudo
 ```python
@@ -115,6 +194,9 @@ Introdução
          print("Ficheiros vazios. Ainda não foram introduzidos todos os dados necessarios")
          pass
 ```
+>def le_de_ficheiro  
+&nbsp;&nbsp;&nbsp;:param nome_ficheiro: nome do ficheiro onde estao os dados  
+&nbsp;&nbsp;&nbsp;:return: o que leu do ficheiro (depende dos dados guardados)
 
 ### Guarda Tudo
 ```python
@@ -122,3 +204,7 @@ Introdução
        with open(nome_do_ficheiro, "wb") as f:
            pickle.dump(dados, f)
 ```
+>def guarda_em_ficheiro
+&nbsp;&nbsp;&nbsp;Obtem a lista guardada no ficheiro e imprime essa lista  
+&nbsp;&nbsp;&nbsp;:param nome_do_ficheiro: nome do ficheiro onde vai guardar os dados  
+&nbsp;&nbsp;&nbsp;:param dados: dados a serem guardados
