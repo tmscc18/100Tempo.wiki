@@ -137,7 +137,8 @@ Introdução
             continue
 ```
 >def cria_report  
-&nbsp;&nbsp;&nbsp;Pede ao utilizador para introduzir um novo reporte mas tem que haver obrigatoriamente um &nbsp;&nbsp;&nbsp;utilizador antes criado  
+&nbsp;&nbsp;&nbsp;Pede ao utilizador para introduzir um novo reporte mas tem que haver  
+&nbsp;&nbsp;&nbsp;obrigatoriamente um utilizador antes criado  
 &nbsp;&nbsp;&nbsp;:return: dicionario com um reporte na forma, \  
 &nbsp;&nbsp;&nbsp;{"clientid": clientid, \  
 &nbsp;&nbsp;&nbsp;"tipo": tipo, \  
@@ -181,7 +182,7 @@ Introdução
 >def imprime_lista_de_dicionarios  
 &nbsp;&nbsp;&nbsp;Obtem a lista guardada no ficheiro e imprime essa lista  
 &nbsp;&nbsp;&nbsp;:param lista: Lista  
-&nbsp;&nbsp;&nbsp;:param Print: Imprime a lista adequadamente indicada anteriormente por meio do menu
+&nbsp;&nbsp;&nbsp;:param Print: Imprime a lista indicada anteriormente por meio do menu
 
 
 ### Carrega Tudo
